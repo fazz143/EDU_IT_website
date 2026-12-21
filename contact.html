@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<head>
+    <title> Edu IT </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js" ></script>
+</head>
+
+      
+<header class="header">
+  <span>
+      <ul>
+          <li><i class="fas fa-phone-alt get"></i> (+94) 771234567 </li>
+          <li><i class="fa-solid fa-clock"></i> Mon-Fri 8:00 to 5:00</li>
+      </ul>
+  </span>
+  
+  <ul>
+      <li><a href="contact.html"><i class="fa-brands fa-facebook"></i></a></li>
+      <li><a href="contact.html"><i class="fa-brands fa-whatsapp"></i></a></li>
+      <li><a href="contact.html"><i class="fa-brands fa-linkedin"></i></a></li>
+      <li><a href="contact.html"><i class="fa-brands fa-twitter"></i></a></li>
+  </ul>
+
+  
+</header>
+
+<nav id="navbar">
+  <img src="images/logo.png">
+  <div class="navigation">
+      <ul>
+          <li><i id="menu-close" class="fa fa-close"></i></li>
+          <li><a  href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a  class="active" href="contact.html">Contact</a></li>
+      </ul>
+      <i id="menu-btn" class="fa fa-bars"></i>
+  </div>
+  
+ 
+</nav>
+
+
+<script>
+window.onscroll = function() {myFunction()};
+
+var navbar = document.getElementById("navbar");
+var sticky = navbar.offsetTop;
+
+function myFunction() {
+  if (window.scrollY >= sticky) {
+    navbar.classList.add("sticky")
+  } 
+  else {
+    navbar.classList.remove("sticky");
+  }
+}
+</script>
+
+  
+
+  
+  
+
+
+
+<!--Blog-->
+<section id ="cont-Home">
+        <h1>Contact Us</h1>
+</section>
+<section id="contact">
+    <div class="getin">
+        <h2>Get in Touch</h2>
+        <p>Looking for help? Fill the form and start a new adventure</p>
+        <div class="getin-details">
+            <h3>Location</h3>
+            <div>
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <p>744 Main Street,Colombo</p>
+            </div>
+
+            <h3>Phone</h3>
+            <div>
+                <i class="fas fa-phone-alt get"></i>
+                <p> (+94) 771234567 <br> (+94) 76569780</p>
+            </div>
+
+            <h3>Support</h3>
+            <div>
+                <i class="fa fa-envelope" aria-hidden="true"></i></i>
+                <p>Edubit@gmail.com <br> Edubitst@yahoo.com</p>
+            </div>
+            <h3>Follow us</h3>
+            <div class="pro-links">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+        </div>
+    </div>
+    <div class="form">
+        <h4> Let's Connect</h4>
+        <p>We are ready Connect with you all, so feel free to contact us</p>
+        <div class="form-row">
+            <input type="text" placeholder="Your name">
+            <input type="text" placeholder="Email">
+        </div>
+        <div class="form-col">
+            <input type="text" placeholder="Subject">
+        </div>
+        <div class="form-col">
+            <textarea name="" id="" cols="30" rows="8" placeholder="Write your feedback here"></textarea>
+        </div>
+        <div class="form-col">
+            <button>Send Message</button>
+        </div>
+    </div>
+</section>
+
+               
+
+
+<!--footer-->
+<footer>
+    <div class="footer-col">
+        <h3>Top Courses</h3>
+        <li>Web development</li>
+        <li>Python Programming</li>
+        <li>DataBase Management</li>
+        <li>JavaScript</li>
+    </div>
+    <div class="footer-col">
+        <h3>Our services</h3>
+        <li>Free courses</li>
+        <li>installment fees</li>
+        <li>Scholarships</li>
+        <li>good education</li>
+    </div>
+
+    <div class="footer-col">
+        <h3>Features</h3>
+        <li>Scholarship Facility</li>
+        <li>Online courses</li>
+        <li>Global certifications</li>
+    </div>
+
+    <div class="footer-col">
+        <h3>Guides</h3>
+        <li>Research</li>
+        <li>Experts</li>
+        <li>Managed services</li>
+        <li>Well website</li>
+    </div>
+
+    <div class="footer-col">
+        <h3>News Letter</h3>
+        <p>You can trust us, feel free to contact us</p>
+        <div class="subscribe">
+            <input type="text" placeholder="your email address">
+            <a href="#" class="yellow">SEND </a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright 2024 All rights reserved | This Website is made by Fazila</p>
+        <div class="pro-links">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            
+
+        </div>
+    </div>
+</footer>    
+
+<script>
+$('#menu-btn').click(function(){
+    $('nav .navigation ul').addClass('active')
+});
+$('#menu-close').click(function(){
+    $('nav .navigation ul').removeClass('active')
+});
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
